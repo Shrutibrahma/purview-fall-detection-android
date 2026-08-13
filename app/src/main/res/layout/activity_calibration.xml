@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- activity_calibration.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Other views in your layout -->
+
+    <TextView
+        android:id="@+id/calibration_instructions"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Follow the instructions to calibrate the app"
+        android:textSize="18sp" />
+
+    <Button
+        android:id="@+id/start_calibration_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Start Calibration" />
+
+
+
+</LinearLayout>
